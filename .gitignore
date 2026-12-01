@@ -1,0 +1,29 @@
+# Ambiente virtual Python
+venv/
+.venv/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Ambiente virtual Python
+venv/
+.venv/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
