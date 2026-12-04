@@ -1,10 +1,11 @@
-# Ambiente virtual Python
+# Ambientes virtuais Python
 venv/
 .venv/
 
 # Credenciais e variáveis de ambiente
 .env
 .env.*
+!.env.example
 
 # Cache Python
 __pycache__/
@@ -13,17 +14,14 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Dados da pipeline
+data/raw/
+data/processed/
+data/curated/
+
 # Sistema operativo
 .DS_Store
 Thumbs.db
 
 # IDE
 .vscode/
-
-# Ambiente virtual Python
-venv/
-.venv/
-
-# Credenciais e variáveis de ambiente
-.env
-.env.*

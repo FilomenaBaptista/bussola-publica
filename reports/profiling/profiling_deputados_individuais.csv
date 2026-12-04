@@ -1,0 +1,35 @@
+﻿campo,presente,ausente,percentagem_presenca,nulo,vazio,tipos
+cpf,513,0,100.0,0,0,string: 513
+dataFalecimento,513,0,100.0,513,513,null: 513
+dataNascimento,513,0,100.0,0,0,string: 513
+escolaridade,513,0,100.0,5,5,"string: 508, null: 5"
+id,513,0,100.0,0,0,integer: 513
+municipioNascimento,513,0,100.0,0,0,string: 513
+nomeCivil,513,0,100.0,0,0,string: 513
+redeSocial,513,0,100.0,0,168,list: 513
+sexo,513,0,100.0,0,0,string: 513
+ufNascimento,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus,513,0,100.0,0,0,object: 513
+ultimoStatus.condicaoEleitoral,513,0,100.0,0,0,string: 513
+ultimoStatus.data,513,0,100.0,0,0,string: 513
+ultimoStatus.descricaoStatus,513,0,100.0,414,506,"null: 414, string: 99"
+ultimoStatus.email,513,0,100.0,513,513,null: 513
+ultimoStatus.gabinete,513,0,100.0,0,0,object: 513
+ultimoStatus.gabinete.andar,513,0,100.0,87,87,"string: 426, null: 87"
+ultimoStatus.gabinete.email,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus.gabinete.nome,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus.gabinete.predio,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus.gabinete.sala,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus.gabinete.telefone,513,0,100.0,1,1,"string: 512, null: 1"
+ultimoStatus.id,513,0,100.0,0,0,integer: 513
+ultimoStatus.idLegislatura,513,0,100.0,0,0,integer: 513
+ultimoStatus.nome,513,0,100.0,0,0,string: 513
+ultimoStatus.nomeEleitoral,513,0,100.0,0,0,string: 513
+ultimoStatus.siglaPartido,513,0,100.0,0,0,string: 513
+ultimoStatus.siglaUf,513,0,100.0,0,0,string: 513
+ultimoStatus.situacao,513,0,100.0,0,0,string: 513
+ultimoStatus.uri,513,0,100.0,0,0,string: 513
+ultimoStatus.uriPartido,513,0,100.0,513,513,null: 513
+ultimoStatus.urlFoto,513,0,100.0,0,0,string: 513
+uri,513,0,100.0,0,0,string: 513
+urlWebsite,513,0,100.0,512,512,"null: 512, string: 1"

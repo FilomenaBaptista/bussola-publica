@@ -3,15 +3,17 @@ import pandas as pd
 from src.database.connection import conectar_bd
 
 
-CAMINHO_CSV = "data/processed/deputados.csv"
+CAMINHO_CSV = "data/processed/deputados_transformados.csv"
 
 
 def carregar_deputados():
 
     df = pd.read_csv(CAMINHO_CSV)
 
-    conexao = conectar_bd()
+    # Converter valores NaN para None, para o PostgreSQL
+    df = df.astype(object).where(pd.notnull(df), None)
 
+    conexao = conectar_bd()
     cursor = conexao.cursor()
 
     query = """
@@ -22,21 +24,42 @@ def carregar_deputados():
             sigla_uf,
             id_legislatura,
             email,
-            url_foto
+            url_foto,
+            municipio_nascimento,
+            uf_nascimento,
+            escolaridade,
+            condicao_eleitoral,
+            situacao_parlamentar
         )
-        VALUES (%s, %s, %s, %s, %s, %s, %s)
-        ON CONFLICT (id) DO NOTHING
+        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+        ON CONFLICT (id) DO UPDATE SET
+            nome = EXCLUDED.nome,
+            sigla_partido = EXCLUDED.sigla_partido,
+            sigla_uf = EXCLUDED.sigla_uf,
+            id_legislatura = EXCLUDED.id_legislatura,
+            email = COALESCE(EXCLUDED.email, deputados.email),
+            url_foto = EXCLUDED.url_foto,
+            municipio_nascimento = EXCLUDED.municipio_nascimento,
+            uf_nascimento = EXCLUDED.uf_nascimento,
+            escolaridade = EXCLUDED.escolaridade,
+            condicao_eleitoral = EXCLUDED.condicao_eleitoral,
+            situacao_parlamentar = EXCLUDED.situacao_parlamentar;
     """
 
     dados = [
         (
             deputado["id"],
             deputado["nome"],
-            deputado["sigla_partido"],
-            deputado["sigla_uf"],
-            deputado["id_legislatura"],
+            deputado["partido"],
+            deputado["uf"],
+            deputado["legislatura"],
             deputado["email"],
-            deputado["url_foto"]
+            deputado["url_foto"],
+            deputado["municipio_nascimento"],
+            deputado["uf_nascimento"],
+            deputado["escolaridade"],
+            deputado["condicao_eleitoral"],
+            deputado["situacao_parlamentar"]
         )
         for _, deputado in df.iterrows()
     ]
@@ -45,12 +68,11 @@ def carregar_deputados():
 
     conexao.commit()
 
-    print(f"Total de deputados processados: {len(dados)}")
+    print(f"Total de deputados carregados: {len(dados)}")
 
     cursor.close()
     conexao.close()
 
 
 if __name__ == "__main__":
-
     carregar_deputados()

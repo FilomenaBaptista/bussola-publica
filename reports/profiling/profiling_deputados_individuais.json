@@ -1,0 +1,314 @@
+{
+    "total_ficheiros": 513,
+    "total_deputados_analisados": 513,
+    "total_campos_identificados": 34,
+    "ficheiros_invalidos": [],
+    "campos": [
+        {
+            "campo": "cpf",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "dataFalecimento",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 513,
+            "vazio": 513,
+            "tipos": "null: 513"
+        },
+        {
+            "campo": "dataNascimento",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "escolaridade",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 5,
+            "vazio": 5,
+            "tipos": "string: 508, null: 5"
+        },
+        {
+            "campo": "id",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "integer: 513"
+        },
+        {
+            "campo": "municipioNascimento",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "nomeCivil",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "redeSocial",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 168,
+            "tipos": "list: 513"
+        },
+        {
+            "campo": "sexo",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ufNascimento",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "object: 513"
+        },
+        {
+            "campo": "ultimoStatus.condicaoEleitoral",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.data",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.descricaoStatus",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 414,
+            "vazio": 506,
+            "tipos": "null: 414, string: 99"
+        },
+        {
+            "campo": "ultimoStatus.email",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 513,
+            "vazio": 513,
+            "tipos": "null: 513"
+        },
+        {
+            "campo": "ultimoStatus.gabinete",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "object: 513"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.andar",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 87,
+            "vazio": 87,
+            "tipos": "string: 426, null: 87"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.email",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.nome",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.predio",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.sala",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus.gabinete.telefone",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 1,
+            "vazio": 1,
+            "tipos": "string: 512, null: 1"
+        },
+        {
+            "campo": "ultimoStatus.id",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "integer: 513"
+        },
+        {
+            "campo": "ultimoStatus.idLegislatura",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "integer: 513"
+        },
+        {
+            "campo": "ultimoStatus.nome",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.nomeEleitoral",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.siglaPartido",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.siglaUf",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.situacao",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.uri",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "ultimoStatus.uriPartido",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 513,
+            "vazio": 513,
+            "tipos": "null: 513"
+        },
+        {
+            "campo": "ultimoStatus.urlFoto",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "uri",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 0,
+            "vazio": 0,
+            "tipos": "string: 513"
+        },
+        {
+            "campo": "urlWebsite",
+            "presente": 513,
+            "ausente": 0,
+            "percentagem_presenca": 100.0,
+            "nulo": 512,
+            "vazio": 512,
+            "tipos": "null: 512, string: 1"
+        }
+    ]
+}
